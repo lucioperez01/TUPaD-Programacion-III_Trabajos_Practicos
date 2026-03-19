@@ -1,0 +1,116 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración Food Store</title>
+</head>
+<body>
+    <header>
+        <h1>Panel de Administración</h1>
+        <a href="index.html">Volver a la tienda</a>
+        <br>
+        <a href="#">Cerrar sesión</a>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+        <table border="1" cellpadding="5">
+            <thead align="center">
+                <th>ID</th>
+                <th>Imagen</th>
+                <th>Nombre</th>
+                <th>Categoría</th>
+                <th>Precio</th>
+                <th>Stock</th>
+                <th>Acciones</th>
+            </thead>
+
+            <tbody align="center">
+                <tr>
+                    <td>1</td>
+                    <td><img src="pizzar-lomito-2.jpg" width="63" height="50" alt="lomito"></td>
+                    <td>Lomito</td>
+                    <td>Sandwichs</td>
+                    <td>13000</td>
+                    <td>4</td>
+                    <td><button>Editar</button> <button>Eliminar</button></td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td><img src="pizza-especial.jpg" width="63" height="50" alt="pizza especial"></td>
+                    <td>Pizza especial</td>
+                    <td>Pizzas</td>
+                    <td>15000</td>
+                    <td>7</td>
+                    <td><button>Editar</button> <button>Eliminar</button></td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td><img src="hamburguesa triple.jpg" width="63" height="42" alt="Hamburguesa triple"></td>
+                    <td>Hamburguesa triple</td>
+                    <td>Hamburguesas</td>
+                    <td>27400</td>
+                    <td>3</td>
+                    <td><button>Editar</button> <button>Eliminar</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section>
+        <form action="agregar productos">
+            <fieldset>
+                <h3>Agregar producto rápido</h3>
+
+                    <label for="nombre_prod">Nombre del producto:</label>
+                    <br>
+                    <input id="nombre_prod" type="text" placeholder="Ej: Lomito completo" required>
+
+                    <br><br>
+
+                    <label for="precio">Precio:</label>
+                    <br>
+                    <input id="precio" type="number" placeholder="Ej:15000" required>
+
+                    <br><br>
+
+                    <label for="stock">Stock inicial:</label>
+                    <br>
+                    <input id="stock" type="number" placeholder="Ej: 3" required min="1" max="100" step="1">
+
+                    <br><br>
+
+                    <label for="Categoria">Categoria:</label>
+                    <br>
+                    <Select id="Categoria" required>
+                        <option value="" disabled selected hidden>Seleccione una categoría...</option>
+                        <option value="Hamburguesas">Hamburguesas</option>
+                        <option value="Sandwitchs">Sandwichs</option>
+                        <option value="Bebidas">Bebidas</option>
+                        <option value="Pizzas">Pizzas</option>
+                    </Select>
+
+                    <br><br>
+
+                    <label for="desc">Descripción:</label>
+                    <br>
+                    <textarea name="description" id="desc"></textarea>
+                    <br><br>
+                    <button type="submit">Guardar producto</button>
+                
+            </fieldset>
+
+        </form>
+    </section>
+    </main>
+
+    <hr>
+    <footer> Panel de Administración - Food Store v.1.0 @2026. Todos los derechos reservados. </footer>
+</body>
+</html>
